@@ -2,7 +2,9 @@
 
 LaTeX source of my undergraduate thesis (TCC) in Computer Engineering at PUCPR, Curitiba, 2025, advised by Prof. Dr. Edson Emílio Scalabrin. The thesis is written in Portuguese: *Desenvolvimento de gerador de modelos de simulação para tomada de decisão no curto prazo usando process mining*.
 
-**[Read the PDF](tcc.pdf)** · Code: [Sim2Log-core](https://github.com/viniciusbregoli/Sim2Log-core)
+**[Read the PDF](tcc.pdf)** · [Open Sim2Log](https://github.com/viniciusbregoli/Sim2Log-core)
+
+The [combined project](https://github.com/viniciusbregoli/Sim2Log-core/pull/2) puts the thesis under `thesis/` alongside the Python simulator. This repository preserves the original document and its revision history.
 
 ## Summary
 
